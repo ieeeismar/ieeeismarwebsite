@@ -96,3 +96,6 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
 .page ul { padding-left:1.2rem; }
 .page li { margin:.3rem 0; }
 .page code { font-size:.9em; background:#f3f3f3; padding:.1em .35em; border-radius:4px; }
+
+.footer-contact { font-size:.9rem; margin:0 0 1rem; }
+.footer-contact a { color:white; font-weight:600; }
