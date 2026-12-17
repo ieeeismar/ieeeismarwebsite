@@ -98,3 +98,25 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
 
 .footer-contact { font-size:.9rem; margin:0 0 1rem; }
 .footer-contact a { color:white; font-weight:600; }
+
+/* Buttons */
+.button { display:inline-block; padding:.6rem 1.3rem; border:2px solid var(--blue); border-radius:6px; color:var(--blue); background:#fff; font-weight:600; font-size:.95rem; text-decoration:none; }
+.button:hover { background:#eef5ff; }
+.button-primary { background:var(--blue); color:#fff; }
+.button-primary:hover { background:#2a76d8; }
+.page a.button { color:var(--blue); } .page a.button-primary { color:#fff; }
+.button-row { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.5rem 0 .5rem; }
+.sponsors .button { margin-top:1.4rem; }
+
+/* Tables on text pages (sponsorship) */
+.page table { width:100%; border-collapse:collapse; font-size:.94rem; line-height:1.5; margin:1rem 0; }
+.page th, .page td { padding:.6rem .7rem; border-bottom:1px solid #ddd; text-align:left; vertical-align:top; }
+.info-table thead { display:none; }
+.info-table td:first-child { width:28%; white-space:nowrap; }
+.table-scroll { overflow-x:auto; }
+.package-table { min-width:640px; }
+.package-table thead th { background:#1f3a52; color:#fff; text-align:center; }
+.package-table tbody th { font-weight:600; color:#222; }
+.package-table td { text-align:center; }
+.page ul.notes { font-size:.85rem; color:#6a6a6a; line-height:1.5; }
+@media (max-width:600px) { .info-table td:first-child { white-space:normal; width:40%; } }
