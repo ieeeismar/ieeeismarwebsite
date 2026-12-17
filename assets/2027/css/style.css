@@ -66,6 +66,8 @@ body { margin:0; padding-top:80px; color:var(--ink); background:#fff; font-famil
 .page h1 { color:var(--blue); font-size:2rem; font-weight:600; line-height:1.25; margin:0 0 1.5rem; }
 .page h2 { color:#222; font-size:1.2rem; font-weight:600; margin:2rem 0 .5rem; }
 .page a { color:#006df2; }
+/* Avoid single-word last lines in paragraphs and lists */
+.page p, .page li, .page td { text-wrap:pretty; }
 .page .meta { color:#6a6a6a; font-size:.9rem; }
 
 /* Footer */
@@ -128,11 +130,11 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
 .package-table th, .package-table td { padding:.9rem 1rem; }
 .package-table thead th { background:#1f3a52; color:#fff; text-align:center; font-size:1rem; border-bottom:4px solid transparent; }
 .package-table thead th:first-child { text-align:left; }
-.package-table thead th:nth-child(2) { border-bottom-color:#b8c4cc; }
+.package-table thead th:nth-child(2) { border-bottom-color:#7fd3ea; }
 .package-table thead th:nth-child(3) { border-bottom-color:#d4af37; }
 .package-table thead th:nth-child(4) { border-bottom-color:#a8a9ad; }
 .package-table thead th:nth-child(5) { border-bottom-color:#b0703c; }
-.package-table thead th:nth-child(6) { border-bottom-color:var(--blue); }
+.package-table thead th:nth-child(6) { border-bottom-color:#6f8aa3; }
 .package-table tbody th { width:26%; font-weight:600; color:#222; background:#fff; position:sticky; left:0; }
 .package-table td { text-align:center; white-space:nowrap; }
 .package-table tbody tr:nth-child(even) td, .package-table tbody tr:nth-child(even) th { background:#f7f9fb; }
