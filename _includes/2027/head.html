@@ -7,7 +7,7 @@
 
     <!-- Self-hosted font and site styles (no Google Fonts requests) -->
     <link rel="preload" href="{{ '/assets/2027/fonts/poppins-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="{{ '/assets/2027/css/style.css' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/assets/2027/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
 
     <!-- IEEE GDPR cookie banner (required by IEEE CS; snippet as provided in the IEEE CS GDPR package) -->
     <script src="https://s3-us-west-2.amazonaws.com/ieeeshutpages/gdpr/settings.js"></script>

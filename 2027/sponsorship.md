@@ -4,6 +4,7 @@ title: Sponsorship
 heading: Sponsorship Opportunities
 description: "Sponsorship packages and application for IEEE ISMAR 2027 in Kobe, Japan, October 11–15, 2027."
 permalink: /2027/sponsorship/
+page_class: page-wide
 ---
 
 IEEE ISMAR 2027 is the 26th edition of the leading international conference on augmented, mixed, and virtual reality. Co-hosted with the Virtual Reality Society of Japan, it will be the fourth ISMAR held in Japan and the first in 12 years. We expect around 700 researchers, students, and industry engineers from around the world.
@@ -15,6 +16,7 @@ Sponsors can present their products and technologies, meet students and early-ca
   <a class="button" href="{{ '/2027/files/IEEE_ISMAR_2027_Prospectus_JP.pdf' | relative_url }}" lang="ja">募集要項（日本語, PDF）</a>
   <a class="button button-primary" href="https://forms.cloud.microsoft/r/yebnM7zUCz" rel="noopener">Apply for Sponsorship</a>
 </div>
+<p class="deadline-note"><strong>Application deadline:</strong> Friday, August 13, 2027 (first come, first served)</p>
 
 ## Conference Overview
 
@@ -53,6 +55,7 @@ Sponsors can present their products and technologies, meet students and early-ca
   </tbody>
 </table>
 </div>
+<p class="table-hint">Swipe the table sideways to see all packages.</p>
 
 <ul class="notes">
   <li>All prices are in Japanese yen and exclude consumption tax, which will be added to the invoice.</li>
@@ -98,6 +101,11 @@ Sponsors can present their products and technologies, meet students and early-ca
 4. Any accident caused by an exhibitor must be resolved at the exhibitor's own responsibility and expense.
 5. The organizing committee may ask sponsors to change exhibits or handouts that it considers inconsistent with the purpose of the conference.
 
-## Contact
-
-For sponsorship inquiries, please contact the IEEE ISMAR 2027 Secretariat (c/o PCO Co., Ltd.) at [ieeeismar2027@pcojapan.jp](mailto:ieeeismar2027@pcojapan.jp).
+<div class="callout" id="contact-sponsorship">
+  <h2>Questions about sponsorship?</h2>
+  <p>Please contact the IEEE ISMAR 2027 Secretariat (c/o PCO Co., Ltd.) at <a href="mailto:ieeeismar2027@pcojapan.jp">ieeeismar2027@pcojapan.jp</a>.</p>
+  <div class="button-row">
+    <a class="button button-primary" href="https://forms.cloud.microsoft/r/yebnM7zUCz" rel="noopener">Apply for Sponsorship</a>
+    <a class="button" href="mailto:ieeeismar2027@pcojapan.jp">Email the Secretariat</a>
+  </div>
+</div>
