@@ -57,6 +57,7 @@ body { margin:0; padding-top:80px; color:var(--ink); background:#fff; font-famil
 .deadline-table th, .deadline-table td { padding:.8rem .3rem; border-bottom:1px solid #ddd; text-align:left; }
 .deadline-table th { color:#222; }
 .deadline-table td:last-child { color:#6a6a6a; }
+.deadline-table a { color:#006df2; font-weight:600; text-decoration:none; }
 .sponsors { margin-top:4.5rem; padding:3.5rem 1.5rem; background:#fafafa; text-align:center; }
 .sponsors h2 { margin:0; color:var(--blue); font-size:2rem; font-weight:600; }
 .sponsors p { margin:1rem auto 0; max-width:620px; }
@@ -121,7 +122,7 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
 
 /* Key/value tables (overview, deadline) */
 .info-table thead { display:none; }
-.info-table td:first-child { width:30%; color:#222; }
+.info-table td:first-child { width:1%; white-space:nowrap; padding-right:2.5rem; color:#222; }
 
 /* Package comparison table */
 .table-scroll { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:1rem 0; border:1px solid #e3e3e3; border-radius:8px; }
@@ -151,7 +152,7 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
 @media (max-width:600px) {
   .info-table, .info-table tbody, .info-table tr, .info-table td { display:block; width:auto; }
   .info-table td { border:0; padding:.15rem 0; }
-  .info-table td:first-child { width:auto; padding-top:.8rem; }
+  .info-table td:first-child { width:auto; white-space:normal; padding-top:.8rem; }
   .info-table tr { border-bottom:1px solid #e3e3e3; padding-bottom:.7rem; }
   .button-row .button { flex:1 1 100%; text-align:center; }
   .callout { padding:1.4rem 1.2rem; }
