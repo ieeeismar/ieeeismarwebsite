@@ -1,7 +1,7 @@
 ---
 layout: 2027/page
 title: Code of Conduct
-heading: Code of Conduct – IEEE ISMAR 2027
+heading: Code of Conduct
 description: "Code of Conduct for IEEE ISMAR 2027 and how to report a concern."
 permalink: /2027/code-of-conduct/
 last_updated: 7 November 2026
