@@ -42,17 +42,18 @@ a { color:var(--link); }
 .theme-toggle .icon-moon { fill:currentColor; stroke:none; }
 .theme-toggle .icon-sun { display:none; }
 
-/* Home hero: key visual as a rounded card at content width; the reflection fades into the page */
-.hero { position:relative; width:calc(100% - 3rem); max-width:1100px; height:clamp(440px,38vw,540px); margin:1.75rem auto 0; border-radius:16px; overflow:hidden;
+/* Home hero: full-width key visual. Almost the whole image is shown; only the faded end of the
+   reflection is trimmed (more on very wide screens, where the height is capped at 82% of the window). */
+.hero { position:relative; height:clamp(480px,49.5vw,82vh);
   display:flex; justify-content:center; text-align:center; color:#fff;
-  background:#050f25 var(--hero-img) center 80%/cover no-repeat; padding-top:clamp(1.5rem,5vh,3rem); }
+  background:#050f25 var(--hero-img) center 15%/cover no-repeat; padding-top:clamp(1.5rem,5vh,3rem); }
 /* soft dark glow behind the hero text and buttons so they stand out from the skyline */
 .hero:before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 42% 38% at 50% 24%, rgba(5,15,37,.7), rgba(5,15,37,0)); pointer-events:none; }
-.hero:after { content:""; position:absolute; left:0; right:0; bottom:0; height:22%; background:linear-gradient(rgba(255,255,255,0), var(--bg)); pointer-events:none; }
+.hero:after { content:""; position:absolute; left:0; right:0; bottom:0; height:18%; background:linear-gradient(rgba(255,255,255,0), var(--bg)); pointer-events:none; }
 [data-theme="dark"] .hero:after { background:linear-gradient(rgba(5,14,39,0), var(--bg)); }
 .hero .content { position:relative; z-index:1; width:min(900px,100%); padding:0 1.25rem; }
 .hero-title { margin:0; line-height:0; }
-.hero-title img { width:min(560px,70vw); height:auto; }
+.hero-title img { width:min(680px,70vw,80vh); height:auto; }
 .hero-sub { margin:1rem 0 .2rem; font-size:1.05rem; opacity:.88; }
 .hero-date { margin:0; font-size:1.5rem; font-weight:600; }
 .hero-cta { margin-top:1.2rem; display:flex; gap:.8rem; flex-wrap:wrap; justify-content:center; }
@@ -178,7 +179,7 @@ footer:before { content:""; position:absolute; top:0; left:0; right:0; height:4p
   .logo img { height:24px; }
   /* phones: stacked and centred, full key visual below the text */
   /* phones: full width, full key visual below the text */
-  .hero { width:100%; height:auto; margin:0; border-radius:0; padding:2.5rem .5rem 72vw; background:#050f25 var(--hero-img-small) 42% bottom/200% auto no-repeat; }
+  .hero { height:auto; padding:2.5rem .5rem 72vw; background:#050f25 var(--hero-img-small) 42% bottom/200% auto no-repeat; }
   .hero:after { height:14%; }
   .hero-title img { width:min(760px,86vw); }
   .hero-sub { font-size:.9rem; } .hero-date { font-size:1.15rem; }
