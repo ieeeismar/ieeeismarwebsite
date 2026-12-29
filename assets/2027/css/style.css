@@ -53,7 +53,7 @@ a { color:var(--link); }
    reflection and some empty sky are trimmed when the height is capped at 82% of the window. */
 .hero { position:relative; height:clamp(480px,49.5vw,82vh);
   display:flex; justify-content:center; text-align:center; color:#fff;
-  background:#050f25 var(--hero-img) center 35%/cover no-repeat; padding-top:clamp(1.5rem,5vh,3rem); }
+  background:#050f25 var(--hero-img) center 35%/cover no-repeat; padding-top:clamp(2.5rem,9vh,5.5rem); }
 /* soft dark glow behind the hero text and buttons so they stand out from the skyline */
 .hero:before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 42% 38% at 50% 24%, rgba(5,15,37,.7), rgba(5,15,37,0)); pointer-events:none; }
 .hero:after { content:""; position:absolute; left:0; right:0; bottom:0; height:18%; background:linear-gradient(rgba(255,255,255,0), var(--bg)); pointer-events:none; }
