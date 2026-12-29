@@ -8,3 +8,6 @@ Thumbs.db
 .idea
 .vscode
 vendor
+
+# Raw design files from the ISMAR 2027 designer (optimized copies live in assets/2027/img)
+Design/
