@@ -1,6 +1,6 @@
 <nav class="navbar" aria-label="Main navigation">
     <a class="logo" href="{{ '/2027/' | relative_url }}"><img src="{{ '/assets/2027/img/logo.png' | relative_url }}" width="292" height="40" alt="IEEE ISMAR 2027"></a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
         {% for item in site.data['2027'].navigation %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a></li>{% endfor %}
     </ul>
     {% if site.data['2027'].settings.dark_mode %}
@@ -9,4 +9,25 @@
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
     </button>
     {% endif %}
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-open" d="M4 7h16M4 12h16M4 17h16"/><path class="icon-close" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
 </nav>
+<script>
+// Phone menu: the menu button is only visible on narrow screens (see style.css)
+(function () {
+    var nav = document.querySelector('.navbar'), btn = nav && nav.querySelector('.menu-toggle');
+    if (!btn) return;
+    function setOpen(open) {
+        nav.classList.toggle('menu-open', open);
+        btn.setAttribute('aria-expanded', open);
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    btn.addEventListener('click', function () { setOpen(!nav.classList.contains('menu-open')); });
+    nav.querySelectorAll('.nav-links a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('click', function (e) { if (!nav.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('menu-open')) { setOpen(false); btn.focus(); }
+    });
+})();
+</script>
