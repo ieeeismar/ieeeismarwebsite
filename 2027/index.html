@@ -6,6 +6,16 @@ description: "IEEE ISMAR 2027 in Kobe, Japan, October 11–15, 2027."
 
   <!-- Hero: key visual by the ISMAR 2027 designer -->
   <section class="hero" aria-label="IEEE ISMAR 2027 key visual: Kobe skyline at night">
+    {% assign img = '/assets/2027/img/' | relative_url %}
+    <!-- srcset: the browser loads the smallest file that is still sharp for the screen (phones show the image at 200% width) -->
+    <img class="hero-bg hero-bg-light" src="{{ img }}skyline-1920.webp"
+         srcset="{{ img }}skyline-1280.webp 1280w, {{ img }}skyline-1920.webp 1920w, {{ img }}skyline-2560.webp 2560w, {{ img }}skyline-3840.webp 3840w"
+         sizes="(max-width: 800px) 200vw, 100vw" width="3840" height="2160" alt="" fetchpriority="high">
+    {% if site.data['2027'].settings.dark_mode %}
+    <img class="hero-bg hero-bg-dark" src="{{ img }}skyline-dark-1920.webp"
+         srcset="{{ img }}skyline-dark-1280.webp 1280w, {{ img }}skyline-dark-1920.webp 1920w, {{ img }}skyline-dark-2560.webp 2560w, {{ img }}skyline-dark-3840.webp 3840w"
+         sizes="(max-width: 800px) 200vw, 100vw" width="3840" height="2160" alt="" loading="lazy">
+    {% endif %}
     <div class="content">
       <h1 class="hero-title"><img src="{{ '/assets/2027/img/logo-white.png' | relative_url }}" width="781" height="107" alt="IEEE ISMAR 2027"></h1>
       <p class="hero-sub">The 26th IEEE International Symposium on Mixed and Augmented Reality</p>
@@ -80,7 +90,9 @@ description: "IEEE ISMAR 2027 in Kobe, Japan, October 11–15, 2027."
   <!-- Kobe -->
   <section class="kobe" id="kobe">
     <figure>
-      <img src="{{ '/assets/2027/img/kobe-hero-1280.jpg' | relative_url }}" width="1280" height="720" alt="Akashi Kaikyō Bridge and the BE KOBE sign" loading="lazy">
+      <img src="{{ '/assets/2027/img/kobe-1280.webp' | relative_url }}"
+           srcset="{{ '/assets/2027/img/kobe-800.webp' | relative_url }} 800w, {{ '/assets/2027/img/kobe-1280.webp' | relative_url }} 1280w, {{ '/assets/2027/img/kobe-1920.webp' | relative_url }} 1920w"
+           sizes="(max-width: 800px) calc(100vw - 3rem), 560px" width="1280" height="720" alt="Akashi Kaikyō Bridge and the BE KOBE sign" loading="lazy">
       <figcaption>Photo: ©KOBE TOURISM BUREAU</figcaption>
     </figure>
     <div>

@@ -4,7 +4,6 @@
    which is set when _data/2027/settings.yml has dark_mode: true and a visitor chooses it. */
 
 /* Self-hosted Poppins (SIL OFL, see ../fonts/OFL.txt). No requests to Google Fonts. */
-@font-face { font-family:Poppins; font-style:normal; font-weight:300; font-display:swap; src:url('../fonts/poppins-latin-300-normal.woff2') format('woff2'); }
 @font-face { font-family:Poppins; font-style:normal; font-weight:400; font-display:swap; src:url('../fonts/poppins-latin-400-normal.woff2') format('woff2'); }
 @font-face { font-family:Poppins; font-style:normal; font-weight:600; font-display:swap; src:url('../fonts/poppins-latin-600-normal.woff2') format('woff2'); }
 @font-face { font-family:Poppins; font-style:normal; font-weight:700; font-display:swap; src:url('../fonts/poppins-latin-700-normal.woff2') format('woff2'); }
@@ -17,9 +16,7 @@
   /* Theme tokens (overridden by the dark theme) */
   --bg:#fff; --text:#26304a; --heading:var(--navy); --muted:#5d667a; --link:#1479c9;
   --line:#e3e7ef; --surface:#fff; --surface-alt:#f4f6fb; --zebra:#f7f9fb; --code:#f1f3f8;
-  /* image-set: high-resolution screens load the 2x files (from the design chairs' high-res exports) */
-  --hero-img:image-set(url('../img/skyline-1920.webp') 1x, url('../img/skyline-3840.webp') 2x);
-  --hero-img-small:image-set(url('../img/skyline-1280.webp') 1x, url('../img/skyline-3840.webp') 2x);
+  /* Band image: high-resolution screens load the 2x file (home banner uses <img srcset> in 2027/index.html) */
   --band-img:image-set(url('../img/band-1200.webp') 1x, url('../img/band-2400.webp') 2x); --band-below:#fff;
 }
 * { box-sizing:border-box; }
@@ -53,14 +50,17 @@ a { color:var(--link); }
 
 /* Home hero: full-width key visual. Almost the whole image is shown; only the faded end of the
    reflection and some empty sky are trimmed when the height is capped at 82% of the window. */
-.hero { position:relative; height:clamp(480px,49.5vw,82vh);
+.hero { position:relative; overflow:hidden; height:clamp(480px,49.5vw,82vh);
   display:flex; justify-content:center; text-align:center; color:#fff;
-  background:#050f25 var(--hero-img) center 35%/cover no-repeat; padding-top:clamp(2.5rem,9vh,5.5rem); }
+  background:#050f25; padding-top:clamp(2.5rem,9vh,5.5rem); }
 /* soft dark glow behind the hero text and buttons so they stand out from the skyline */
-.hero:before { content:""; position:absolute; inset:0; background:radial-gradient(ellipse 42% 38% at 50% 24%, rgba(5,15,37,.7), rgba(5,15,37,0)); pointer-events:none; }
-.hero:after { content:""; position:absolute; left:0; right:0; bottom:0; height:18%; background:linear-gradient(rgba(255,255,255,0), var(--bg)); pointer-events:none; }
+.hero-bg { position:absolute; inset:0; z-index:0; width:100%; height:100%; object-fit:cover; object-position:center 35%; }
+.hero-bg-dark, [data-theme="dark"] .hero-bg-light { display:none; }
+[data-theme="dark"] .hero-bg-dark { display:block; }
+.hero:before { content:""; position:absolute; inset:0; z-index:1; background:radial-gradient(ellipse 42% 38% at 50% 24%, rgba(5,15,37,.7), rgba(5,15,37,0)); pointer-events:none; }
+.hero:after { content:""; position:absolute; z-index:1; left:0; right:0; bottom:0; height:18%; background:linear-gradient(rgba(255,255,255,0), var(--bg)); pointer-events:none; }
 [data-theme="dark"] .hero:after { background:linear-gradient(rgba(5,14,39,0), var(--bg)); }
-.hero .content { position:relative; z-index:1; width:min(900px,100%); padding:0 1.25rem; }
+.hero .content { position:relative; z-index:2; width:min(900px,100%); padding:0 1.25rem; }
 .hero-title { margin:0; line-height:0; }
 .hero-title img { width:min(680px,70vw,80vh); height:auto; }
 .hero-sub { margin:1rem 0 .2rem; font-size:1.05rem; opacity:.88; }
@@ -194,7 +194,8 @@ footer:before { content:""; position:absolute; top:0; left:0; right:0; height:4p
   .logo img { height:24px; }
   /* phones: stacked and centred, full key visual below the text */
   /* phones: full width, full key visual below the text */
-  .hero { height:auto; padding:2.5rem .5rem 72vw; background:#050f25 var(--hero-img-small) 42% bottom/200% auto no-repeat; }
+  .hero { height:auto; padding:2.5rem .5rem 72vw; }
+  .hero-bg { inset:auto; left:-42%; bottom:0; width:200%; height:auto; }
   .hero:after { height:14%; }
   .hero-title img { width:min(760px,86vw); }
   .hero-sub { font-size:.9rem; } .hero-date { font-size:1.15rem; }
@@ -239,8 +240,6 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
   color-scheme:dark;
   --bg:var(--night); --text:#c9d2e6; --heading:#fff; --muted:#9aa6c2; --link:var(--cyan);
   --line:#1b2850; --surface:#0d1838; --surface-alt:#0a1430; --zebra:#101d42; --code:#14214a;
-  --hero-img:image-set(url('../img/skyline-dark-1920.webp') 1x, url('../img/skyline-dark-3840.webp') 2x);
-  --hero-img-small:image-set(url('../img/skyline-dark-1280.webp') 1x, url('../img/skyline-dark-3840.webp') 2x);
   --band-img:image-set(url('../img/band-dark-1200.webp') 1x, url('../img/band-dark-2400.webp') 2x); --band-below:var(--night);
 }
 [data-theme="dark"] .navbar { background:rgba(5,14,39,.94); box-shadow:0 1px 0 rgba(255,255,255,.08); }
