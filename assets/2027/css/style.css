@@ -17,10 +17,10 @@
   /* Theme tokens (overridden by the dark theme) */
   --bg:#fff; --text:#26304a; --heading:var(--navy); --muted:#5d667a; --link:#1479c9;
   --line:#e3e7ef; --surface:#fff; --surface-alt:#f4f6fb; --zebra:#f7f9fb; --code:#f1f3f8;
-  /* image-set: high-resolution screens load the sharper -2x files rendered from the vector artwork */
-  --hero-img:image-set(url('../img/skyline.jpg') 1x, url('../img/skyline-2x.jpg') 2x);
-  --hero-img-small:image-set(url('../img/skyline-1280.jpg') 1x, url('../img/skyline-2x.jpg') 2x);
-  --band-img:image-set(url('../img/band.jpg') 1x, url('../img/band-2x.jpg') 2x); --band-below:#fff;
+  /* image-set: high-resolution screens load the 2x files (from the design chairs' high-res exports) */
+  --hero-img:image-set(url('../img/skyline-1920.webp') 1x, url('../img/skyline-3840.webp') 2x);
+  --hero-img-small:image-set(url('../img/skyline-1280.webp') 1x, url('../img/skyline-3840.webp') 2x);
+  --band-img:image-set(url('../img/band-1200.webp') 1x, url('../img/band-2400.webp') 2x); --band-below:#fff;
 }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
@@ -239,9 +239,9 @@ html body .cc-window .cc-btn:hover { filter:brightness(1.1); }
   color-scheme:dark;
   --bg:var(--night); --text:#c9d2e6; --heading:#fff; --muted:#9aa6c2; --link:var(--cyan);
   --line:#1b2850; --surface:#0d1838; --surface-alt:#0a1430; --zebra:#101d42; --code:#14214a;
-  --hero-img:image-set(url('../img/skyline-dark.jpg') 1x, url('../img/skyline-dark-2x.jpg') 2x);
-  --hero-img-small:image-set(url('../img/skyline-dark-1280.jpg') 1x, url('../img/skyline-dark-2x.jpg') 2x);
-  --band-img:image-set(url('../img/band-dark.jpg') 1x, url('../img/band-dark-2x.jpg') 2x); --band-below:var(--night);
+  --hero-img:image-set(url('../img/skyline-dark-1920.webp') 1x, url('../img/skyline-dark-3840.webp') 2x);
+  --hero-img-small:image-set(url('../img/skyline-dark-1280.webp') 1x, url('../img/skyline-dark-3840.webp') 2x);
+  --band-img:image-set(url('../img/band-dark-1200.webp') 1x, url('../img/band-dark-2400.webp') 2x); --band-below:var(--night);
 }
 [data-theme="dark"] .navbar { background:rgba(5,14,39,.94); box-shadow:0 1px 0 rgba(255,255,255,.08); }
 [data-theme="dark"] .logo img { content:url('../img/logo-white.png'); }
