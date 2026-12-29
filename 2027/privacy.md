@@ -14,7 +14,7 @@ This website is hosted on GitHub Pages (GitHub, Inc.). GitHub logs the IP addres
 
 ## Cookies and analytics
 
-This website does not use analytics or advertising cookies and does not track visitors. The cookie banner stores a single cookie (`cookieconsent_status`) to remember that you dismissed it. The banner script is loaded from IEEE (Amazon Web Services) and cdnjs (Cloudflare), which receive your IP address when delivering these files. Fonts and images are served from this website.
+This website does not use analytics or advertising cookies and does not track visitors. The cookie banner stores a single cookie (`cookieconsent_status`) to remember that you dismissed it. The banner script is loaded from IEEE (Amazon Web Services) and cdnjs (Cloudflare), which receive your IP address when delivering these files. Fonts and images are served from this website.{% if site.data['2027'].settings.dark_mode %} If you switch to dark mode, your browser keeps this choice in its local storage (`ismar2027-theme`); it is not sent to any server.{% endif %}
 
 ## Registration and other forms
 

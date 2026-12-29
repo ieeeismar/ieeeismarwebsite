@@ -1,6 +1,12 @@
 <nav class="navbar" aria-label="Main navigation">
-    <a class="logo" href="{{ '/2027/' | relative_url }}">IEEE ISMAR<small>2027 · KOBE, JAPAN</small></a>
+    <a class="logo" href="{{ '/2027/' | relative_url }}"><img src="{{ '/assets/2027/img/logo.png' | relative_url }}" width="292" height="40" alt="IEEE ISMAR 2027"></a>
     <ul class="nav-links">
-        {% for item in site.data['2027'].navigation %}<li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>{% endfor %}
+        {% for item in site.data['2027'].navigation %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a></li>{% endfor %}
     </ul>
+    {% if site.data['2027'].settings.dark_mode %}
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+    </button>
+    {% endif %}
 </nav>

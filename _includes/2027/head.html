@@ -5,6 +5,10 @@
     <meta name="keywords" content="IEEE, ISMAR, IEEE ISMAR 2027, Kobe, Augmented Reality, Mixed Reality, Virtual Reality" />
     <title>{% if page.title %}{{ page.title }} — {% endif %}IEEE ISMAR 2027{% unless page.title %} — Kobe, Japan{% endunless %}</title>
 
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/2027/img/favicon-32.png' | relative_url }}" />
+    <link rel="apple-touch-icon" href="{{ '/assets/2027/img/apple-touch-icon.png' | relative_url }}" />
+    {% if site.data['2027'].settings.dark_mode %}<script>try { if (localStorage.getItem('ismar2027-theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}</script>{% endif %}
+
     <!-- Self-hosted font and site styles (no Google Fonts requests) -->
     <link rel="preload" href="{{ '/assets/2027/fonts/poppins-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{{ '/assets/2027/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
@@ -15,7 +19,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.0.3/cookieconsent.min.js"></script>
     <script>
     // ISMAR 2027 styling only; IEEE's banner text and policy link stay unchanged.
-    json.palette = {"popup": {"background": "#1f3a52", "text": "#ffffff"}, "button": {"background": "#3a8bf3", "text": "#ffffff"}};
+    json.palette = {"popup": {"background": "#0d1734", "text": "#ffffff"}, "button": {"background": "#1479c9", "text": "#ffffff"}};
     json.theme = "classic";
     window.addEventListener("load", function(){
     window.cookieconsent.initialise(json)

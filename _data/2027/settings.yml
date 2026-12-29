@@ -1,0 +1,7 @@
+# IEEE ISMAR 2027 site switches
+#
+# dark_mode: false -> light design only (default).
+# dark_mode: true  -> shows the moon/sun button in the navigation bar. Visitors can then
+#                     switch to the dark design; their choice is kept in local storage
+#                     (the privacy notice mentions this automatically when enabled).
+dark_mode: false

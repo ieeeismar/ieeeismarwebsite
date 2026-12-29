@@ -1,5 +1,6 @@
 <footer>
-    <p class="footer-title">IEEE ISMAR 2027 &nbsp;|&nbsp; Kobe, Japan &nbsp;|&nbsp; October 11–15, 2027</p>
+    <img class="footer-logo" src="{{ '/assets/2027/img/logo-white.png' | relative_url }}" width="175" height="24" alt="IEEE ISMAR 2027" loading="lazy">
+    <p class="footer-title">Kobe, Japan &nbsp;|&nbsp; October 11–15, 2027</p>
     <p class="footer-contact" id="contact">Contact the General Chairs: <a href="mailto:generalchairs2027@ieeeismar.net">generalchairs2027@ieeeismar.net</a></p>
     <ul class="footer-links">
         <li><a href="{{ '/2027/code-of-conduct/' | relative_url }}">Code of Conduct</a></li>
@@ -9,3 +10,23 @@
         <li><a href="https://www.ieee.org/conferences/event-terms-and-conditions.html" rel="noopener">IEEE Event Terms and Conditions</a></li>
     </ul>
 </footer>
+{% if site.data['2027'].settings.dark_mode %}
+<script>
+(function () {
+    var root = document.documentElement, btn = document.querySelector('.theme-toggle');
+    if (!btn) return;
+    function sync() {
+        var dark = root.getAttribute('data-theme') === 'dark';
+        btn.setAttribute('aria-pressed', dark);
+        btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    }
+    sync();
+    btn.addEventListener('click', function () {
+        var dark = root.getAttribute('data-theme') !== 'dark';
+        if (dark) root.setAttribute('data-theme', 'dark'); else root.removeAttribute('data-theme');
+        try { localStorage.setItem('ismar2027-theme', dark ? 'dark' : 'light'); } catch (e) {}
+        sync();
+    });
+})();
+</script>
+{% endif %}
